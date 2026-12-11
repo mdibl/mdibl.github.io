@@ -1090,7 +1090,9 @@ Excel's native format (`.xlsx`, `.xls`) has several serious limitations for long
 
 ### How to Save as CSV
 
-A **CSV (comma-separated values)** file is plain text — columns separated by commas, rows separated by line breaks. It can be opened and read by virtually every software tool in existence, now and in the future.
+A **CSV (comma-separated values)** file is plain text. Commas separate fields, and line breaks separate records when they occur outside a quoted field. A quoted field can contain commas or line breaks.
+
+Open this [sample with a multiline note](https://spreadsheettoapp.ai/examples/csv-notes-multiline.csv) in a text editor and in a spreadsheet or CSV reader. The file has five physical lines including the header, but it contains three data records. The two lines of the note for request ML-102 belong to one cell.
 
 To export from Excel:
 
